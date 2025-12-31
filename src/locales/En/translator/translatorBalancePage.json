@@ -1,0 +1,22 @@
+{
+  "my_balance_label": "My balance",
+  "balance_label": "Balance",
+  "currency": "won",
+  "withdrawal_of_funds_btn": "Withdrawal of funds",
+  "details": "Details",
+  "withdrawal_of_funds_heading": "Withdrawal of funds",
+  "withdrawal_of_funds_page_text": "The minimum withdrawal amount is 50,000 won. Enter your account number and the funds will be credited to you within one working day.",
+  "bank_account_number_label": "Bank account number",
+  "bank_account_number_input_placeholder": "Bank account number",
+  "bank_name_label": "Bank name",
+  "bank_name_input_placeholder": "Your bank name",
+  "amount_to_withdraw_label": "Amount to withdraw",
+  "amount_to_withdraw_input_placeholder": "Amount to withdraw",
+  "withdraw_btn": "Withdraw",
+  "support_btn": "Support",
+  "loading": "Loading...",
+  "field_required": "This field is required",
+  "modal_heading": "Withdrawal of funds succeeded",
+  "modal_content": "The funds will be credited to your account within one working day.",
+  "modal_btn": "Great!"
+}

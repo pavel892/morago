@@ -1,0 +1,16 @@
+{
+  "online": "Online",
+  "offline": "Offline",
+  "currency": "won",
+  "minutes": "minutes",
+  "callBtn": "Call",
+  "notAvailableBtn": "Not Available",
+  "inputPlaceholer": "Search Topic",
+  "nextBtn": "Next",
+  "selectedTopicLabel": "Selected Topic",
+  "noSelectedTopicLabel": "No selected topic",
+  "availableTranslatorsLabel": "Available Translators",
+  "translator": "Translator",
+  "availability": "Availability",
+  "loading": "Loading..."
+}

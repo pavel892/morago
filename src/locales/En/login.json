@@ -1,0 +1,16 @@
+{
+  "login": "Log in",
+  "description": "Log in to take advantage of all the app's features",
+  "user_btn": "I am a user",
+  "translator_btn": "I am a translator",
+  "label_phoneInput": "Phone number",
+  "placeholder_phoneInput": "Enter your phone number without dashes",
+  "label_passwordInput": "Password",
+  "placeholder_passwordInput": "Enter your password",
+  "login_btn": "Log in",
+  "logging_in_btn": "Logging in...",
+  "register_btn": "Register",
+  "forgotPassword_btn": "Forgot password",
+  "input_error": "Invalid number or password",
+  "input_error_required": "Invalid number or password"
+}

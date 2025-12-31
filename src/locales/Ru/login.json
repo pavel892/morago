@@ -1,0 +1,16 @@
+{
+  "login": "Вход",
+  "description": "Войдите, чтобы воспользоваться всеми функциями приложения",
+  "user_btn": "Я пользователь",
+  "translator_btn": "Я переводчик",
+  "label_phoneInput": "Номер телефона",
+  "placeholder_phoneInput": "Введите ваш номер телефона без дефисов",
+  "label_passwordInput": "Пароль",
+  "placeholder_passwordInput": "Введите ваш пароль",
+  "login_btn": "Войти",
+  "logging_in_btn": "Вход...",
+  "register_btn": "Зарегистрироваться",
+  "forgotPassword_btn": "Забыли пароль?",
+  "input_error": "Неверный номер или пароль",
+  "input_error_required": "Неверный номер или пароль"
+}

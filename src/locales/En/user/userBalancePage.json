@@ -1,0 +1,20 @@
+{
+  "my_balance_label": "My balance",
+  "top_up_balance_label": "Top up balance",
+  "currency": "won",
+  "details_label": "Details",
+  "top_up_balance_text": "The minimum top-up amount is 10,000 won. Funds will be credited to the account within one working day.",
+  "account_for_top_up_label": "Account for top-up",
+  "copy_btn": "Copy",
+  "select_name_of_bank_label": "Select name of bank",
+  "sender_name_label": "Sender's name",
+  "input_placeholder": "Last Name First Name",
+  "amount_to_top_up_label": "Amount to top up",
+  "field_required": "This field is required",
+  "request_top_up_btn": "Request top-up",
+  "loading": "Loading...",
+  "support_btn": "Support",
+  "modal_heading": "Top-up request completed successfully",
+  "modal_content": "Funds will be credited to your balance within one working day.",
+  "modal_btn": "Great!"
+}

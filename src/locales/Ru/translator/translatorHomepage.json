@@ -1,0 +1,9 @@
+{
+  "my_balance_label": "Мой баланс",
+  "currency": "вон",
+  "available_btn": "Доступные",
+  "not_available_btn": "Недоступные",
+  "call_history": "История звонков",
+  "no_call_history": "Нет истории звонков",
+  "loading": "Загрузка..."
+}

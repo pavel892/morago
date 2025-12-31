@@ -1,0 +1,15 @@
+{
+  "heading": "User Registration",
+  "text": "Register to access all the benefits of the app",
+  "label_phoneInput": "Phone number",
+  "placeholder_phoneInput": "Enter your phone number without \"-\"",
+  "password": "Password",
+  "password_input": "Enter your password",
+  "password_confirm_input": "Repeat again",
+  "register_btn": "Register",
+  "have_account": "Already have an account",
+  "confirm_msg": "By clicking the button, you consent to the processing of your personal data",
+  "input_error": "Invalid number format",
+  "error_msg": "Password must be at least 9 characters",
+  "error_do_not_match": "Passwords do not match"
+}

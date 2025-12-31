@@ -1,0 +1,17 @@
+.translator-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.translator-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.translator-profile-no-image {
+  width: 50px;
+  height: 50px;
+  background: #a7a9b7;
+  border-radius: 10px;
+}

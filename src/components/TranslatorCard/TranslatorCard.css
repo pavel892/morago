@@ -1,0 +1,24 @@
+.translator-card-container {
+  display: flex;
+  padding-left: 10px;
+  padding-right: 10px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  width: 100%;
+  height: 70px;
+  border: 1px solid #f3f3f3;
+  margin-bottom: 15px;
+}
+
+.translator-card-container .rating-container {
+  margin-top: 12px;
+  align-self: flex-start;
+}
+
+.translator-card-container .date {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: #a7a9b7;
+}

@@ -1,0 +1,16 @@
+{
+  "online": "Онлайн",
+  "offline": "Оффлайн",
+  "currency": "вон",
+  "minutes": "минут",
+  "callBtn": "Позвонить",
+  "notAvailableBtn": "Не доступен (а)",
+  "inputPlaceholer": "Поиск темы",
+  "nextBtn": "Далее",
+  "selectedTopicLabel": "Выбранная Тема",
+  "noSelectedTopicLabel": "Тема не выбрана",
+  "availableTranslatorsLabel": "Доступные Переводчики",
+  "translator": "Переводчик (ца)",
+  "availability": "Доступность",
+  "loading": "Загрузка..."
+}

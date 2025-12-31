@@ -1,0 +1,124 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  min-width: 1840px;
+}
+
+.theme-card{
+  background:#fff;
+  border:1px solid #E1E1E1;
+  border-radius:8px;
+  width:760px;
+  height: 550px;
+  margin:30px auto;
+  padding:44px;
+  margin-right: 550px;
+}
+
+.breadcrumbs8 .link {
+  font-size: 14px;
+  color: #7749F8;
+}
+
+.breadcrumbs8 {
+  margin-left: 20px;
+  margin-top: -10px;
+}
+
+/* Верхняя полоса */
+.upload-row{
+  display:flex;
+  height:178px;
+  width:100%;
+  background:#f5f5f5;          /* светло-серый как справа на скрине */
+  border-radius:6px;
+  overflow:hidden;
+  cursor:pointer;
+}
+
+.upload-left{
+  width:174px;                  /* узкая левая секция */
+  background:#E9E9E9;           /* тёмно-серый из макета */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.upload-right{
+  flex:1;                       /* просто светло-серая часть */
+  background:#f5f5f5;
+}
+
+.upload-arrow{
+  font-size:22px;
+  line-height:1;
+  color:#222;
+}
+
+.upload-preview{
+  position:absolute;
+  inset:12px;                   /* превью оставляет небольшие поля */
+  width:auto;
+  height:auto;
+  max-width:calc(100% - 24px);
+  max-height:calc(100% - 24px);
+  object-fit:cover;
+  border-radius:6px;
+}
+
+/* Форма под полосой */
+.form-block{
+  margin-top:18px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  max-width:440px;              /* ширина инпутов как на скрине */
+}
+
+.label{
+  font-size:14px;
+  color:#2c2c2c;
+  font-weight:500;
+}
+
+.input{
+  width:100%;
+  height:32px;
+  padding:6px 10px;
+  border:1px solid #CFCFCF;
+  border-radius:4px;
+  outline:none;
+  background:#fff;
+}
+
+.select-wrap{ position:relative; }
+
+/* Низ: кнопки */
+.actions2{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin-top:28px;
+  margin-right:200px;
+}
+
+.cancel-btn2{
+  background:#F5F5F5;
+  border:1px solid #cfcfcf;
+  padding:10px 40px;
+  border-radius:4px;
+  width: 12%;
+  cursor:pointer;
+}
+
+.save-btn2{
+  background:#222222;
+  color:#fff;
+  border:none;
+  padding:10px 40px;
+  border-radius:4px;
+  width: 12%;
+  cursor:pointer;
+}

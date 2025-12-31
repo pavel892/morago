@@ -1,0 +1,79 @@
+.translator-calls-header-container {
+  background: #1d272f;
+  height: 110px;
+  margin-bottom: 30px;
+}
+
+.translator-calls-header-container .inner-div {
+  display: flex;
+  position: relative;
+  align-items: center;
+  width: 100%;
+}
+
+.translator-calls-header-container .logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 64px;
+}
+
+.translator-calls-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  width: 87%;
+}
+
+.translator-calls-container .translator-calls-button-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background: #f8f9fb;
+  margin-bottom: 30px;
+  border-radius: 50px;
+}
+
+.translator-calls-container .calls-type-button {
+  width: 49%;
+  height: 42px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+.translator-calls-container .all-calls-type-button {
+  margin-left: 4px;
+}
+
+.translator-calls-container .missed-calls-type-button {
+  margin-right: 4px;
+}
+
+.translator-calls-container .calls-type-button-onfocus {
+  background-color: #eb9412;
+  color: #ffffff;
+  box-shadow: 0 4px 40px rgba(167, 169, 183, 0.15);
+  font-weight: 600;
+}
+
+.translator-calls-container .calls-type-button-no-focus {
+  background-color: #f8f9fb;
+  color: #a7a9b7;
+  font-weight: 500;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.recent-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 20px;
+}

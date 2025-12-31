@@ -1,0 +1,14 @@
+{
+  "my_balance_label": "My balance",
+  "minutes": "min",
+  "top_up_btn": "Top up",
+  "select_btn": "Select a translator and call",
+  "topics_label": "My recent selected topics",
+  "calls_label": "My recent calls",
+  "modal_heading": "First call free!",
+  "modal_text": "Try the Morago Translate service on us",
+  "try_btn": "Try",
+  "second_modal_heading": "Insufficient funds",
+  "second_modal_text": "Top up your balance",
+  "later_btn": "Later"
+}

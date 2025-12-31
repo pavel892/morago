@@ -1,0 +1,22 @@
+{
+  "my_balance_label": "Мой баланс",
+  "balance_label": "Баланс",
+  "currency": "вон",
+  "withdrawal_of_funds_btn": "Вывод средств",
+  "details": "Детали",
+  "withdrawal_of_funds_heading": "Вывод средств",
+  "withdrawal_of_funds_page_text": "Минимальная сумма вывода 50,000 вон. Введите номер своего счёта, и средства будут зачислены в течение одного рабочего дня.",
+  "bank_account_number_label": "Номер банковского счёта",
+  "bank_account_number_input_placeholder": "Номер банковского счёта",
+  "bank_name_label": "Название банка",
+  "bank_name_input_placeholder": "Название вашего банка",
+  "amount_to_withdraw_label": "Сумма к выводу",
+  "amount_to_withdraw_input_placeholder": "Сумма к выводу",
+  "withdraw_btn": "Вывести",
+  "support_btn": "Поддержка",
+  "loading": "Загрузка...",
+  "field_required": "Это поле обязательно к заполнению",
+  "modal_heading": "Вывод средств успешен",
+  "modal_content": "Средства будут зачислены на ваш счёт в течение одного рабочего дня.",
+  "modal_btn": "Отлично!"
+}

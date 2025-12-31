@@ -1,0 +1,22 @@
+.splashscreen-container {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #015f76;
+  transition-property: opacity;
+  transition-duration: 1000ms;
+  width: 430px;
+  margin: 0 auto;
+}
+
+.splashscreen {
+  opacity: 1;
+}
+
+.splashscreen-close {
+  opacity: 0;
+  pointer-events: none;
+}

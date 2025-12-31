@@ -1,0 +1,9 @@
+{
+  "my_balance_label": "My balance",
+  "currency": "won",
+  "available_btn": "Available",
+  "not_available_btn": "Not available",
+  "call_history": "Call history",
+  "no_call_history": "No call history",
+  "loading": "Loading..."
+}

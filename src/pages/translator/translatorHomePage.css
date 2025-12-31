@@ -1,0 +1,125 @@
+.translator-home-page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.translator-home-page-container .translator-home-page-inner-container {
+  position: relative;
+  display: inline-block;
+  top: -1px;
+  margin-bottom: 30px;
+}
+
+.translator-home-page-container .translator-home-page-upper-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 87%;
+}
+
+.translator-home-page-container .translator-home-page-upper-inner-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 69px;
+  margin-bottom: 30px;
+}
+
+.translator-home-page-container .translator-home-page-logo-container {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.translator-home-page-container .translator-home-page-notifications-container {
+  margin-left: auto;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.translator-home-page-container .translator-home-page-balance-container {
+  width: 100%;
+  height: 86px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.translator-home-page-container .translator-home-page-balance-header {
+  margin-bottom: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  color: #a7a9b7;
+}
+
+.translator-home-page-container .translator-home-page-balance-inner-container {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+
+.translator-home-page-container .translator-home-page-buttons-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background: #f8f9fb;
+  border-radius: 50px;
+}
+
+.translator-home-page-container .users-list-button {
+  width: 49%;
+  height: 42px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+.translator-home-page-container .available-users-list-button {
+  margin-left: 4px;
+}
+
+.translator-home-page-container .not-available-users-list-button {
+  margin-right: 4px;
+}
+
+.translator-home-page-container .available-users-list-button-on-focus {
+  background-color: #3ab500;
+  color: #ffffff;
+  box-shadow: 0 4px 40px rgba(167, 169, 183, 0.15);
+  font-weight: 600;
+}
+
+.translator-home-page-container .not-available-users-list-button-on-focus {
+  background-color: #a91414;
+  color: #ffffff;
+  box-shadow: 0 4px 40px rgba(167, 169, 183, 0.15);
+  font-weight: 600;
+}
+
+.translator-home-page-container .users-list-button-no-focus {
+  background-color: #f8f9fb;
+  color: #a7a9b7;
+  font-weight: 500;
+}
+
+.translator-home-page-container .translator-home-page-bottom-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  width: 87%;
+}

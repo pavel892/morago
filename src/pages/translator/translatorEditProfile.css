@@ -1,0 +1,201 @@
+
+.tep-wrapper {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #ffffff;
+}
+
+.tep-wrapper label {
+  display: block;
+  margin: 18px 0 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.tep-avatar-box {
+  position: relative;          
+  width: 96px;
+  height: 96px;
+  margin: 8px auto 32px;
+}
+
+.tep-avatar-placeholder,
+.tep-avatar-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 18px;
+  background: #e5e7eb;
+  object-fit: cover;
+}
+
+.tep-avatar-camera {
+  position: absolute;
+  bottom: -75px;
+  right: -60px;
+  cursor: pointer;
+}
+
+.tep-input-box {
+  width: 100%;
+  height: 50px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tep-input-box:focus-within {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+.tep-input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #111827;
+}
+
+.tep-input-box input::placeholder {
+  color: #9ca3af;
+}
+
+.tep-icon {
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.tep-wrapper h3 {
+  margin: 28px 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.theme-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tep-theme-card {
+  height: 48px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+
+  transition: all 0.15s ease;
+}
+
+.tep-theme-card:hover {
+  border-color: #f97316;
+}
+
+.tep-theme-card.active {
+  border-color: #f97316;
+  background: #fff7ed;
+}
+
+.tep-checkbox {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  border: 1.5px solid #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.tep-theme-card.active .tep-checkbox {
+  background: #f97316;
+  border-color: #f97316;
+}
+
+.tep-theme-card span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.tep-language-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tep-lang-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 999px;
+
+  background: #f3f4f6;
+  color: #111827;
+  border: none;
+  cursor: pointer;
+
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tep-lang-btn:hover {
+  background: #e5e7eb;
+}
+
+.tep-lang-btn.active {
+  background: #f97316;
+  color: #ffffff;
+}
+
+.tep-save-btn {
+  width: 100%;
+  height: 54px;
+  margin-top: 36px;
+
+  border: none;
+  border-radius: 28px;
+
+  background: linear-gradient(180deg, #fb923c, #f97316);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tep-save-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(249, 115, 22, 0.45);
+}
+
+.tep-save-btn:active {
+  transform: translateY(0);
+}
+
+.tep-policy-text {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  color: #9ca3af;
+}

@@ -1,0 +1,182 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  width: 430px;
+}
+
+.login-container .container-inner {
+  align-self: center;
+  width: 87%;
+}
+
+.login-container h1 {
+  margin-top: 102px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 30px;
+  color: #191d31;
+}
+
+@media (max-width: 395px) {
+  .login-container h1 {
+    margin-top: 20px;
+  }
+}
+
+.login-container h2 {
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 30px;
+  color: #a7a9b7;
+  width: 194px;
+}
+
+.login-container .button-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background: #f8f9fb;
+  margin-bottom: 30px;
+  border-radius: 50px;
+}
+
+.login-container .role-button {
+  width: 49%;
+  height: 42px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+.login-container .user-role-button {
+  margin-left: 4px;
+}
+
+.login-container .translator-role-button {
+  margin-right: 4px;
+}
+
+.login-container .role-button-onfocus {
+  background-color: #eb9412;
+  color: #ffffff;
+  box-shadow: 0 4px 40px rgba(167, 169, 183, 0.15);
+  font-weight: 600;
+}
+
+.login-container .role-button-no-focus {
+  background-color: #f8f9fb;
+  color: #a7a9b7;
+  font-weight: 500;
+}
+
+.login-container .phone-number-label,
+.login-container .password-label {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+  display: inline-block;
+  color: #191d31;
+}
+
+.login-container input {
+  width: 100%;
+  height: 52px;
+  border: 1px solid #f3f3f3;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #191d31;
+  background-size: 24px 24px;
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+  padding-left: calc(8% + 24px);
+}
+
+.login-container input::placeholder {
+  color: #a7a9b7;
+}
+
+.login-container .input-phone {
+  background: url('../../public/call.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+  margin-bottom: 20px;
+}
+
+.login-container .input-password {
+  background: url('../../public/lock.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+  margin-bottom: 40px;
+}
+
+.login-container .input-phone:focus {
+  background: url('../../public/call-onfocus.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+  border-color: #191d31;
+  outline: none;
+}
+
+.login-container .input-password:focus {
+  background: url('../../public/lock-onfocus.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+  border-color: #191d31;
+  outline: none;
+}
+
+.login-container .phone-input-onerror {
+  color: #b50000;
+  background: url('../../public/call-error.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+}
+
+.login-container .password-input-onerror {
+  color: #b50000;
+  background: url('../../public/lock-error.svg');
+  background-repeat: no-repeat;
+  background-position: left 4% center;
+}
+
+@media (max-width: 395px) {
+  .login-container input {
+    font-size: 12px;
+  }
+}
+
+.login-container .button-container-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-container .login-button {
+  background-color: #015f76;
+  width: 100%;
+  height: 56px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  color: #ffffff;
+}
+
+.login-container .register-button {
+  background-color: #f8f9fb;
+  width: 100%;
+  height: 56px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 30px;
+  color: #191d31;
+}
+
+.login-container .forgot-password-button {
+  width: 100%;
+  height: 56px;
+  font-size: 16px;
+  color: #a7a9b7;
+}

@@ -1,0 +1,48 @@
+.call-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  cursor: pointer;
+
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
+}
+
+.call-card:hover {
+  background: #f8f9fb;
+}
+
+.call-card * {
+  pointer-events: none;
+}
+
+.call-card-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.call-card-center {
+  flex: 1;
+}
+
+.call-card-name {
+  font-weight: 600;
+  color: #191d31;
+  margin: 0;
+}
+
+.call-card-subject {
+  font-size: 14px;
+  color: #a7a9b7;
+}
+
+.call-card-right {
+  text-align: right;
+  font-size: 14px;
+  color: #191d31;
+}
